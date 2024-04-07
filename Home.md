@@ -21,9 +21,9 @@ https://github.com/shiomar-salazar/MISW-PF-Grupo1-Movil
 ### Flujo de trabajo
 | Nombre rama | Propósito |
 | - | - |
-| master | Tener el código productivo en versiones siempre estables |
-| feature/XXX| XXX: equivale al número de tarea que se está desarrollando o HU, en estas ramas cada miembro del equipo, desarrollara las funcionalidades necesarias para el cumplimiento del caso de uso y los criterios de aceptación, antes de integrar en master|
-| fix/master-xxx| xxx: equivale al número de versión generada, si luego de generar una versión en producción, se encuentra un bug o algo a corregir que no se identifico previamente, se crea esta rama a partir de master, se corrige el defecto y luego se hace merge nuevamente a la rama master para asegurar que todo el código se encuentre actualizado|
+| main | Tener el código productivo en versiones siempre estables |
+| feature/XXX| XXX: equivale al número de tarea que se está desarrollando o HU, en estas ramas cada miembro del equipo, desarrollara las funcionalidades necesarias para el cumplimiento del caso de uso y los criterios de aceptación, antes de integrar en main|
+| fix/master-xxx| xxx: equivale al número de versión generada, si luego de generar una versión en producción, se encuentra un bug o algo a corregir que no se identifico previamente, se crea esta rama a partir de main, se corrige el defecto y luego se hace merge nuevamente a la rama master para asegurar que todo el código se encuentre actualizado|
 
 
 ### Flujo de Integracion y Despliegue Continuo:
